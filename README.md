@@ -31,4 +31,4 @@ aether --clean      # Deep clean cache, logs & compact RAM
 ```
 
 ## 👤 Author
-**Abdu-rahmane Naciri (QQ-Abdul)**
+**Abdu-rahmane Naciri (QQ-CyberAbdul)**
